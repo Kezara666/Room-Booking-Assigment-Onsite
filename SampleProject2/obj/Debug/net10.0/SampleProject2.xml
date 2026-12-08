@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SampleProject2</name>
+    </assembly>
+    <members>
+        <member name="M:SampleProject2.Controllers.BookingController.CreateBooking(SampleProject2.DTOs.BookingRequest)">
+            <summary>Any logged-in user can book a room; the booking is owned by that user.</summary>
+        </member>
+        <member name="M:SampleProject2.Controllers.BookingController.UpdateBooking(System.Int32,SampleProject2.DTOs.BookingRequest)">
+            <summary>The booking's owner or an Admin can update it.</summary>
+        </member>
+        <member name="M:SampleProject2.Controllers.BookingController.DeleteBooking(System.Int32)">
+            <summary>The booking's owner or an Admin can delete it.</summary>
+        </member>
+        <member name="T:SampleProject2.DTOs.BookingRequest">
+            <summary>Body for creating or updating a booking. The booker is taken from the logged-in user.</summary>
+        </member>
+        <member name="P:SampleProject2.DTOs.BookingRequest.RoomId">
+            <example>1</example>
+        </member>
+        <member name="P:SampleProject2.DTOs.BookingRequest.Title">
+            <example>Team standup</example>
+        </member>
+        <member name="P:SampleProject2.DTOs.BookingRequest.StartTime">
+            <example>2027-01-10T09:00:00</example>
+        </member>
+        <member name="P:SampleProject2.DTOs.BookingRequest.EndTime">
+            <summary>Optional; leave null for an open-ended booking.</summary>
+            <example>2027-01-10T10:00:00</example>
+        </member>
+        <member name="P:SampleProject2.DTOs.BookingRequest.AttendeeCount">
+            <example>5</example>
+        </member>
+        <member name="T:SampleProject2.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:SampleProject2.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SampleProject2.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SampleProject2.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

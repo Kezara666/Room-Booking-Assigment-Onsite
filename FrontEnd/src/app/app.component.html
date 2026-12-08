@@ -1,0 +1,12 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary" *ngIf="loggedIn">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/bookings">Room Booking</a>
+    <div class="navbar-nav ms-auto">
+      <a class="nav-link" routerLink="/bookings" routerLinkActive="active">Bookings</a>
+    </div>
+  </div>
+</nav>
+
+<main [class.container]="loggedIn" [class.mt-4]="loggedIn">
+  <router-outlet></router-outlet>
+</main>
